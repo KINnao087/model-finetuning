@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML / Model files
+*.gguf
+*.bin
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.h5
+
+# LoRA adapters & compiled cache
+lora-adapter/
+lora-adapter-instruct/
+lora-adapter-instruct2/
+unsloth_compiled_cache/
+
+# Native libraries (llama-tools DLLs are platform-specific)
+llama-tools/
+
+# Ollama
+ollama-adapter-test/
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
